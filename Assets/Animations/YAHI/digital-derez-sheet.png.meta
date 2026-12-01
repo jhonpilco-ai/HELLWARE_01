@@ -1,0 +1,2237 @@
+fileFormatVersion: 2
+guid: cd822c3a209ed3a49b4595afcfc8a829
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8829521677136381846
+    second: digital-derez-sheet_0
+  - first:
+      213: -8099461092864697695
+    second: digital-derez-sheet_1
+  - first:
+      213: 5380761310050976771
+    second: digital-derez-sheet_2
+  - first:
+      213: 3847971223973311676
+    second: digital-derez-sheet_3
+  - first:
+      213: -2872502134588919984
+    second: digital-derez-sheet_4
+  - first:
+      213: 8661206221109455688
+    second: digital-derez-sheet_5
+  - first:
+      213: 7592760791574968209
+    second: digital-derez-sheet_6
+  - first:
+      213: 2840813571236783332
+    second: digital-derez-sheet_7
+  - first:
+      213: -814755595571949701
+    second: digital-derez-sheet_8
+  - first:
+      213: -6742011109437763053
+    second: digital-derez-sheet_9
+  - first:
+      213: 167391161332621928
+    second: digital-derez-sheet_10
+  - first:
+      213: -4571009904254552417
+    second: digital-derez-sheet_11
+  - first:
+      213: 7001746005312195079
+    second: digital-derez-sheet_12
+  - first:
+      213: -4646206094250587514
+    second: digital-derez-sheet_13
+  - first:
+      213: -1171671103560836682
+    second: digital-derez-sheet_14
+  - first:
+      213: 4852009673848861617
+    second: digital-derez-sheet_15
+  - first:
+      213: 6811550393610916711
+    second: digital-derez-sheet_16
+  - first:
+      213: -1855746787667980418
+    second: digital-derez-sheet_17
+  - first:
+      213: 3887782391312569334
+    second: digital-derez-sheet_18
+  - first:
+      213: -6467020485517858508
+    second: digital-derez-sheet_19
+  - first:
+      213: -2235130285209128902
+    second: digital-derez-sheet_20
+  - first:
+      213: -978930765265340420
+    second: digital-derez-sheet_21
+  - first:
+      213: -8849436085603693362
+    second: digital-derez-sheet_22
+  - first:
+      213: -7548452440729912941
+    second: digital-derez-sheet_23
+  - first:
+      213: 3407327899919974207
+    second: digital-derez-sheet_24
+  - first:
+      213: 6024485064470312104
+    second: digital-derez-sheet_25
+  - first:
+      213: -1971230041878593549
+    second: digital-derez-sheet_26
+  - first:
+      213: -1175628520157785130
+    second: digital-derez-sheet_27
+  - first:
+      213: 8671893849059924475
+    second: digital-derez-sheet_28
+  - first:
+      213: 5474416037277528420
+    second: digital-derez-sheet_29
+  - first:
+      213: -5549532447527394058
+    second: digital-derez-sheet_30
+  - first:
+      213: -1360068875434145536
+    second: digital-derez-sheet_31
+  - first:
+      213: 6004451141218430785
+    second: digital-derez-sheet_32
+  - first:
+      213: 1830605804277508161
+    second: digital-derez-sheet_33
+  - first:
+      213: 6170228264196821140
+    second: digital-derez-sheet_34
+  - first:
+      213: 8139511642657621161
+    second: digital-derez-sheet_35
+  - first:
+      213: -7774361060394731321
+    second: digital-derez-sheet_36
+  - first:
+      213: 5758111896063221889
+    second: digital-derez-sheet_37
+  - first:
+      213: 8338904771316616412
+    second: digital-derez-sheet_38
+  - first:
+      213: 4515615482456418670
+    second: digital-derez-sheet_39
+  - first:
+      213: -5059681869598631986
+    second: digital-derez-sheet_40
+  - first:
+      213: -7887800675672711954
+    second: digital-derez-sheet_41
+  - first:
+      213: 5744841889992763219
+    second: digital-derez-sheet_42
+  - first:
+      213: -9013522090099524829
+    second: digital-derez-sheet_43
+  - first:
+      213: 3223145453677394381
+    second: digital-derez-sheet_44
+  - first:
+      213: 6279495804280631606
+    second: digital-derez-sheet_45
+  - first:
+      213: 2511311924987715486
+    second: digital-derez-sheet_46
+  - first:
+      213: -6427247727142728272
+    second: digital-derez-sheet_47
+  - first:
+      213: 834036041529766720
+    second: digital-derez-sheet_48
+  - first:
+      213: 906099550917830220
+    second: digital-derez-sheet_49
+  - first:
+      213: 6661773243692799938
+    second: digital-derez-sheet_50
+  - first:
+      213: 992520276783593772
+    second: digital-derez-sheet_51
+  - first:
+      213: -1809614686190246126
+    second: digital-derez-sheet_52
+  - first:
+      213: -3367423250809830947
+    second: digital-derez-sheet_53
+  - first:
+      213: 4645620828649495218
+    second: digital-derez-sheet_54
+  - first:
+      213: -923582415090767595
+    second: digital-derez-sheet_55
+  - first:
+      213: 7743568214790821429
+    second: digital-derez-sheet_56
+  - first:
+      213: 4923200560122340812
+    second: digital-derez-sheet_57
+  - first:
+      213: -6208311295106424576
+    second: digital-derez-sheet_58
+  - first:
+      213: -3780337169672678933
+    second: digital-derez-sheet_59
+  - first:
+      213: -320906109655721841
+    second: digital-derez-sheet_60
+  - first:
+      213: -8392602382158643977
+    second: digital-derez-sheet_61
+  - first:
+      213: -1953664720458237066
+    second: digital-derez-sheet_62
+  - first:
+      213: 486166991472671048
+    second: digital-derez-sheet_63
+  - first:
+      213: 1270661731409866069
+    second: digital-derez-sheet_64
+  - first:
+      213: 5538174174992026089
+    second: digital-derez-sheet_65
+  - first:
+      213: 4526587827254777803
+    second: digital-derez-sheet_66
+  - first:
+      213: -486334584502555678
+    second: digital-derez-sheet_67
+  - first:
+      213: -6350707145461892898
+    second: digital-derez-sheet_68
+  - first:
+      213: -620512611645369019
+    second: digital-derez-sheet_69
+  - first:
+      213: -7252096119008576277
+    second: digital-derez-sheet_70
+  - first:
+      213: 3662934117532841756
+    second: digital-derez-sheet_71
+  - first:
+      213: -6802985444081934750
+    second: digital-derez-sheet_72
+  - first:
+      213: 4414016724628396740
+    second: digital-derez-sheet_73
+  - first:
+      213: 5206808903079839947
+    second: digital-derez-sheet_74
+  - first:
+      213: -2732582801163396492
+    second: digital-derez-sheet_75
+  - first:
+      213: 4130807248612690011
+    second: digital-derez-sheet_76
+  - first:
+      213: 1645628081186595886
+    second: digital-derez-sheet_77
+  - first:
+      213: 4901046745187018536
+    second: digital-derez-sheet_78
+  - first:
+      213: 5200581858437432944
+    second: digital-derez-sheet_79
+  - first:
+      213: 7147398194474895035
+    second: digital-derez-sheet_80
+  - first:
+      213: -4139305242723710790
+    second: digital-derez-sheet_81
+  - first:
+      213: -4047335386601841310
+    second: digital-derez-sheet_82
+  - first:
+      213: -8497682951542943730
+    second: digital-derez-sheet_83
+  - first:
+      213: -304048033749220609
+    second: digital-derez-sheet_84
+  - first:
+      213: -2698154326019872753
+    second: digital-derez-sheet_85
+  - first:
+      213: -6770010983015004189
+    second: digital-derez-sheet_86
+  - first:
+      213: 6080610228331725637
+    second: digital-derez-sheet_87
+  - first:
+      213: 2947821633309022029
+    second: digital-derez-sheet_88
+  - first:
+      213: -6783302929090928554
+    second: digital-derez-sheet_89
+  - first:
+      213: 7151866555842466517
+    second: digital-derez-sheet_90
+  - first:
+      213: 267350740898999604
+    second: digital-derez-sheet_91
+  - first:
+      213: 1705609186966354820
+    second: digital-derez-sheet_92
+  - first:
+      213: -3985021675609194458
+    second: digital-derez-sheet_93
+  - first:
+      213: -6850064039684605565
+    second: digital-derez-sheet_94
+  - first:
+      213: 2963180022825052738
+    second: digital-derez-sheet_95
+  - first:
+      213: -8871663466809177734
+    second: digital-derez-sheet_96
+  - first:
+      213: 8536533954393641686
+    second: digital-derez-sheet_97
+  - first:
+      213: -7881945805702438124
+    second: digital-derez-sheet_98
+  - first:
+      213: -5936360879107274806
+    second: digital-derez-sheet_99
+  - first:
+      213: 4813917583188438435
+    second: digital-derez-sheet_100
+  - first:
+      213: 8450568241480575817
+    second: digital-derez-sheet_101
+  - first:
+      213: 193172765089772261
+    second: digital-derez-sheet_102
+  - first:
+      213: 7162635886260629302
+    second: digital-derez-sheet_103
+  - first:
+      213: -5247267094910831998
+    second: digital-derez-sheet_104
+  - first:
+      213: 8742227881249854652
+    second: digital-derez-sheet_105
+  - first:
+      213: -4363769049036341308
+    second: digital-derez-sheet_106
+  - first:
+      213: 2523928174478491158
+    second: digital-derez-sheet_107
+  - first:
+      213: -3165715618232332057
+    second: digital-derez-sheet_108
+  - first:
+      213: 6070652377082351357
+    second: digital-derez-sheet_109
+  - first:
+      213: 710571391642870944
+    second: digital-derez-sheet_110
+  - first:
+      213: -1165958355795817072
+    second: digital-derez-sheet_111
+  - first:
+      213: 1856727212811052967
+    second: digital-derez-sheet_112
+  - first:
+      213: -3764484135426734704
+    second: digital-derez-sheet_113
+  - first:
+      213: -6105625338611367806
+    second: digital-derez-sheet_114
+  - first:
+      213: 793418523720267639
+    second: digital-derez-sheet_115
+  - first:
+      213: 7507462156328507188
+    second: digital-derez-sheet_116
+  - first:
+      213: 1554645345392779195
+    second: digital-derez-sheet_117
+  - first:
+      213: 7482349767794654207
+    second: digital-derez-sheet_118
+  - first:
+      213: -5984261310260211966
+    second: digital-derez-sheet_119
+  - first:
+      213: -3030562560360142951
+    second: digital-derez-sheet_120
+  - first:
+      213: -1886528467263730979
+    second: digital-derez-sheet_121
+  - first:
+      213: -4192187922358612767
+    second: digital-derez-sheet_122
+  - first:
+      213: 2878809697278834212
+    second: digital-derez-sheet_123
+  - first:
+      213: -3226165809448142082
+    second: digital-derez-sheet_124
+  - first:
+      213: -5596792782489023187
+    second: digital-derez-sheet_125
+  - first:
+      213: -8962180269064416627
+    second: digital-derez-sheet_126
+  - first:
+      213: 5447834145329916180
+    second: digital-derez-sheet_127
+  - first:
+      213: 6459462710794669504
+    second: digital-derez-sheet_128
+  - first:
+      213: -2510864345256152599
+    second: digital-derez-sheet_129
+  - first:
+      213: -3847696429213499833
+    second: digital-derez-sheet_130
+  - first:
+      213: -442738720096125234
+    second: digital-derez-sheet_131
+  - first:
+      213: -9082449173952576777
+    second: digital-derez-sheet_132
+  - first:
+      213: -9073849053755203921
+    second: digital-derez-sheet_133
+  - first:
+      213: 9163775919771290009
+    second: digital-derez-sheet_134
+  - first:
+      213: -6890428969011905075
+    second: digital-derez-sheet_135
+  - first:
+      213: -3623558150092997730
+    second: digital-derez-sheet_136
+  - first:
+      213: -3909055431731423926
+    second: digital-derez-sheet_137
+  - first:
+      213: 6910055418054942607
+    second: digital-derez-sheet_138
+  - first:
+      213: 5340586364884596224
+    second: digital-derez-sheet_139
+  - first:
+      213: 7719132566367975762
+    second: digital-derez-sheet_140
+  - first:
+      213: -9155631035123788846
+    second: digital-derez-sheet_141
+  - first:
+      213: -6856872218659241841
+    second: digital-derez-sheet_142
+  - first:
+      213: 5115526332263443737
+    second: digital-derez-sheet_143
+  - first:
+      213: -6518903655561357197
+    second: digital-derez-sheet_144
+  - first:
+      213: 8407056779115423226
+    second: digital-derez-sheet_145
+  - first:
+      213: -7129601324315982740
+    second: digital-derez-sheet_146
+  - first:
+      213: -2264606897266091705
+    second: digital-derez-sheet_147
+  - first:
+      213: -1552114883862688391
+    second: digital-derez-sheet_148
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: digital-derez-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697435e3f23c88a70800000000000000
+      internalID: 8829521677136381846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aad3bf7c0fe89f80800000000000000
+      internalID: -8099461092864697695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30401ca27ed4caa40800000000000000
+      internalID: 5380761310050976771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4bad6d07db66530800000000000000
+      internalID: 3847971223973311676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fa64b1782d228d0800000000000000
+      internalID: -2872502134588919984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84be1a74b29c23870800000000000000
+      internalID: 8661206221109455688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197f65636b7ee5960800000000000000
+      internalID: 7592760791574968209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e46daa44e89c6720800000000000000
+      internalID: 2840813571236783332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1757
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f0c234a1861b4f0800000000000000
+      internalID: -814755595571949701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312993edd909f62a0800000000000000
+      internalID: -6742011109437763053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86265c5df51b25200800000000000000
+      internalID: 167391161332621928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f967d18d5b28090c0800000000000000
+      internalID: -4571009904254552417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ac42e15e23b2160800000000000000
+      internalID: 7001746005312195079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a40f68c2c558fb0800000000000000
+      internalID: -4646206094250587514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b99aaec6536dbfe0800000000000000
+      internalID: -1171671103560836682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b33580671dc55340800000000000000
+      internalID: 4852009673848861617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763d9dc6efc778e50800000000000000
+      internalID: 6811550393610916711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1506
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f4af7f0201f36e0800000000000000
+      internalID: -1855746787667980418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3543e8c7d24f530800000000000000
+      internalID: 3887782391312569334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439a885d1278046a0800000000000000
+      internalID: -6467020485517858508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30746b09d83bf0e0800000000000000
+      internalID: -2235130285209128902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf778a4d7a32a62f0800000000000000
+      internalID: -978930765265340420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc811734cc703580800000000000000
+      internalID: -8849436085603693362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399fc52af728e3790800000000000000
+      internalID: -7548452440729912941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ff1041ca2494f20800000000000000
+      internalID: 3407327899919974207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4366e3f354b9350800000000000000
+      internalID: 6024485064470312104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1255
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff7f3f88b8c4a4e0800000000000000
+      internalID: -1971230041878593549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d35d24f6145fafe0800000000000000
+      internalID: -1175628520157785130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf99c139281c85870800000000000000
+      internalID: 8671893849059924475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461f0a6916809fb40800000000000000
+      internalID: 5474416037277528420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f420a344a91cf2b0800000000000000
+      internalID: -5549532447527394058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009cea15090102de0800000000000000
+      internalID: -1360068875434145536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f638fff78145350800000000000000
+      internalID: 6004451141218430785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148aabfa74e976910800000000000000
+      internalID: 1830605804277508161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490d68e3aed01a550800000000000000
+      internalID: 6170228264196821140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1004
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a483c9c6ba55f070800000000000000
+      internalID: 8139511642657621161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8fa8f4ecbeb1490800000000000000
+      internalID: -7774361060394731321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180accdf24ce8ef40800000000000000
+      internalID: 5758111896063221889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc032645bdb9b370800000000000000
+      internalID: 8338904771316616412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69a1164b50baae30800000000000000
+      internalID: 4515615482456418670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7d61e952668c9b0800000000000000
+      internalID: -5059681869598631986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec117ba317e88290800000000000000
+      internalID: -7887800675672711954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3576dcfe247c9bf40800000000000000
+      internalID: 5744841889992763219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b3b7c2a6989e280800000000000000
+      internalID: -9013522090099524829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 753
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc93bd196b9eabc20800000000000000
+      internalID: 3223145453677394381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631f3bee920452750800000000000000
+      internalID: 6279495804280631606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_46
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f5819e3e8f9d220800000000000000
+      internalID: 2511311924987715486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_47
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd8834ce34ddc6a0800000000000000
+      internalID: -6427247727142728272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_48
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04331416c57139b00800000000000000
+      internalID: 834036041529766720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c462997adbc139c00800000000000000
+      internalID: 906099550917830220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7d284387f537c50800000000000000
+      internalID: 6661773243692799938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29fe02eee326cd00800000000000000
+      internalID: 992520276783593772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_52
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217ec49d705f2e6e0800000000000000
+      internalID: -1809614686190246126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_53
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 502
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1c61f05628441d0800000000000000
+      internalID: -3367423250809830947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba1fc4b78f887040800000000000000
+      internalID: 4645620828649495218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_55
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519a7b3dfa6ce23f0800000000000000
+      internalID: -923582415090767595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_56
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536dc90a34ea67b60800000000000000
+      internalID: 7743568214790821429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_57
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5a81043d8b25440800000000000000
+      internalID: 4923200560122340812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001e22825c5a7d9a0800000000000000
+      internalID: -6208311295106424576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1547e8f5b898bc0800000000000000
+      internalID: -3780337169672678933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88d7bfe799eb8bf0800000000000000
+      internalID: -320906109655721841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_61
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc365e699c778b80800000000000000
+      internalID: -8392602382158643977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_62
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 251
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bbfd6a94033e4e0800000000000000
+      internalID: -1953664720458237066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849bf3c8d463fb600800000000000000
+      internalID: 486166991472671048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_64
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95075c35c905d14f836c6ec0cee3576
+      internalID: 1270661731409866069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_65
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cddd3a4538ae23409bf08f523fedbbe
+      internalID: 5538174174992026089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_66
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7682e97b9f759b24eb9010a5a2629b1b
+      internalID: 4526587827254777803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef4433f8b4cb63469aaec1140eb0590
+      internalID: -486334584502555678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a04933a4d7851439965883ad7d62a0
+      internalID: -6350707145461892898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847473e2953d0ed4784b74a60bf91a27
+      internalID: -620512611645369019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_70
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaba641dd44c38b4cae8f6d22db5aab0
+      internalID: -7252096119008576277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: digital-derez-sheet_71
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 0
+        width: 291
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f52596092091bd04abd97826b91c6e71
+      internalID: 3662934117532841756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df0a9f8fb3c4dd347a710edf4a1c8f1a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":8.0},"gridSpriteSize":{"x":291.0,"y":251.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      digital-derez-sheet_0: 8829521677136381846
+      digital-derez-sheet_1: -8099461092864697695
+      digital-derez-sheet_10: 167391161332621928
+      digital-derez-sheet_11: -4571009904254552417
+      digital-derez-sheet_12: 7001746005312195079
+      digital-derez-sheet_13: -4646206094250587514
+      digital-derez-sheet_14: -1171671103560836682
+      digital-derez-sheet_15: 4852009673848861617
+      digital-derez-sheet_16: 6811550393610916711
+      digital-derez-sheet_17: -1855746787667980418
+      digital-derez-sheet_18: 3887782391312569334
+      digital-derez-sheet_19: -6467020485517858508
+      digital-derez-sheet_2: 5380761310050976771
+      digital-derez-sheet_20: -2235130285209128902
+      digital-derez-sheet_21: -978930765265340420
+      digital-derez-sheet_22: -8849436085603693362
+      digital-derez-sheet_23: -7548452440729912941
+      digital-derez-sheet_24: 3407327899919974207
+      digital-derez-sheet_25: 6024485064470312104
+      digital-derez-sheet_26: -1971230041878593549
+      digital-derez-sheet_27: -1175628520157785130
+      digital-derez-sheet_28: 8671893849059924475
+      digital-derez-sheet_29: 5474416037277528420
+      digital-derez-sheet_3: 3847971223973311676
+      digital-derez-sheet_30: -5549532447527394058
+      digital-derez-sheet_31: -1360068875434145536
+      digital-derez-sheet_32: 6004451141218430785
+      digital-derez-sheet_33: 1830605804277508161
+      digital-derez-sheet_34: 6170228264196821140
+      digital-derez-sheet_35: 8139511642657621161
+      digital-derez-sheet_36: -7774361060394731321
+      digital-derez-sheet_37: 5758111896063221889
+      digital-derez-sheet_38: 8338904771316616412
+      digital-derez-sheet_39: 4515615482456418670
+      digital-derez-sheet_4: -2872502134588919984
+      digital-derez-sheet_40: -5059681869598631986
+      digital-derez-sheet_41: -7887800675672711954
+      digital-derez-sheet_42: 5744841889992763219
+      digital-derez-sheet_43: -9013522090099524829
+      digital-derez-sheet_44: 3223145453677394381
+      digital-derez-sheet_45: 6279495804280631606
+      digital-derez-sheet_46: 2511311924987715486
+      digital-derez-sheet_47: -6427247727142728272
+      digital-derez-sheet_48: 834036041529766720
+      digital-derez-sheet_49: 906099550917830220
+      digital-derez-sheet_5: 8661206221109455688
+      digital-derez-sheet_50: 6661773243692799938
+      digital-derez-sheet_51: 992520276783593772
+      digital-derez-sheet_52: -1809614686190246126
+      digital-derez-sheet_53: -3367423250809830947
+      digital-derez-sheet_54: 4645620828649495218
+      digital-derez-sheet_55: -923582415090767595
+      digital-derez-sheet_56: 7743568214790821429
+      digital-derez-sheet_57: 4923200560122340812
+      digital-derez-sheet_58: -6208311295106424576
+      digital-derez-sheet_59: -3780337169672678933
+      digital-derez-sheet_6: 7592760791574968209
+      digital-derez-sheet_60: -320906109655721841
+      digital-derez-sheet_61: -8392602382158643977
+      digital-derez-sheet_62: -1953664720458237066
+      digital-derez-sheet_63: 486166991472671048
+      digital-derez-sheet_64: 1270661731409866069
+      digital-derez-sheet_65: 5538174174992026089
+      digital-derez-sheet_66: 4526587827254777803
+      digital-derez-sheet_67: -486334584502555678
+      digital-derez-sheet_68: -6350707145461892898
+      digital-derez-sheet_69: -620512611645369019
+      digital-derez-sheet_7: 2840813571236783332
+      digital-derez-sheet_70: -7252096119008576277
+      digital-derez-sheet_71: 3662934117532841756
+      digital-derez-sheet_8: -814755595571949701
+      digital-derez-sheet_9: -6742011109437763053
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3382 @@
+fileFormatVersion: 2
+guid: 8335d9ceeba77794c8981f727ada31c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5411052105071753859
+    second: "Cubo servidor industrial isom\xE9trico_0"
+  - first:
+      213: -8489713621945760662
+    second: "Cubo servidor industrial isom\xE9trico_1"
+  - first:
+      213: -2005745651819704674
+    second: "Cubo servidor industrial isom\xE9trico_2"
+  - first:
+      213: -8057943313107170280
+    second: "Cubo servidor industrial isom\xE9trico_3"
+  - first:
+      213: 6084434312115366443
+    second: "Cubo servidor industrial isom\xE9trico_4"
+  - first:
+      213: -6208600381342951178
+    second: "Cubo servidor industrial isom\xE9trico_5"
+  - first:
+      213: -3172016325757450686
+    second: "Cubo servidor industrial isom\xE9trico_6"
+  - first:
+      213: 5562087810982688281
+    second: "Cubo servidor industrial isom\xE9trico_7"
+  - first:
+      213: 4982998929306068459
+    second: "Cubo servidor industrial isom\xE9trico_8"
+  - first:
+      213: -3643479664927519821
+    second: "Cubo servidor industrial isom\xE9trico_9"
+  - first:
+      213: 946608217776474351
+    second: "Cubo servidor industrial isom\xE9trico_10"
+  - first:
+      213: 6318849612800594798
+    second: "Cubo servidor industrial isom\xE9trico_11"
+  - first:
+      213: -4451080387611750283
+    second: "Cubo servidor industrial isom\xE9trico_12"
+  - first:
+      213: 1837102297018808953
+    second: "Cubo servidor industrial isom\xE9trico_13"
+  - first:
+      213: 621158240570145342
+    second: "Cubo servidor industrial isom\xE9trico_14"
+  - first:
+      213: -6464903001196308033
+    second: "Cubo servidor industrial isom\xE9trico_15"
+  - first:
+      213: -1454982204087664067
+    second: "Cubo servidor industrial isom\xE9trico_16"
+  - first:
+      213: -5024233688019262545
+    second: "Cubo servidor industrial isom\xE9trico_17"
+  - first:
+      213: -8700708725466060157
+    second: "Cubo servidor industrial isom\xE9trico_18"
+  - first:
+      213: 2632546528353520233
+    second: "Cubo servidor industrial isom\xE9trico_19"
+  - first:
+      213: -8295605455171468798
+    second: "Cubo servidor industrial isom\xE9trico_20"
+  - first:
+      213: 1459420380462319069
+    second: "Cubo servidor industrial isom\xE9trico_21"
+  - first:
+      213: -864708305546798473
+    second: "Cubo servidor industrial isom\xE9trico_22"
+  - first:
+      213: 7501332431390238326
+    second: "Cubo servidor industrial isom\xE9trico_23"
+  - first:
+      213: 71991209666951298
+    second: "Cubo servidor industrial isom\xE9trico_24"
+  - first:
+      213: -3505074752049712507
+    second: "Cubo servidor industrial isom\xE9trico_25"
+  - first:
+      213: 1001477100244070917
+    second: "Cubo servidor industrial isom\xE9trico_26"
+  - first:
+      213: -7515183177047297295
+    second: "Cubo servidor industrial isom\xE9trico_27"
+  - first:
+      213: 201800008870926262
+    second: "Cubo servidor industrial isom\xE9trico_28"
+  - first:
+      213: 4952758292903901285
+    second: "Cubo servidor industrial isom\xE9trico_29"
+  - first:
+      213: -8409930015334564016
+    second: "Cubo servidor industrial isom\xE9trico_30"
+  - first:
+      213: -4353412925986723883
+    second: "Cubo servidor industrial isom\xE9trico_31"
+  - first:
+      213: 4900998122614883668
+    second: "Cubo servidor industrial isom\xE9trico_32"
+  - first:
+      213: 1013299116490181
+    second: "Cubo servidor industrial isom\xE9trico_33"
+  - first:
+      213: 6914161665768928657
+    second: "Cubo servidor industrial isom\xE9trico_34"
+  - first:
+      213: -2169165355513454984
+    second: "Cubo servidor industrial isom\xE9trico_35"
+  - first:
+      213: -785909582778122688
+    second: "Cubo servidor industrial isom\xE9trico_36"
+  - first:
+      213: 8564302627362287023
+    second: "Cubo servidor industrial isom\xE9trico_37"
+  - first:
+      213: -4610822556823144915
+    second: "Cubo servidor industrial isom\xE9trico_38"
+  - first:
+      213: -7814125033964513261
+    second: "Cubo servidor industrial isom\xE9trico_39"
+  - first:
+      213: 8538067406304583918
+    second: "Cubo servidor industrial isom\xE9trico_40"
+  - first:
+      213: 7176499367321905554
+    second: "Cubo servidor industrial isom\xE9trico_41"
+  - first:
+      213: 6217782644035508989
+    second: "Cubo servidor industrial isom\xE9trico_42"
+  - first:
+      213: -7531793375141523206
+    second: "Cubo servidor industrial isom\xE9trico_43"
+  - first:
+      213: 7683454467294407631
+    second: "Cubo servidor industrial isom\xE9trico_44"
+  - first:
+      213: -3989022269777984746
+    second: "Cubo servidor industrial isom\xE9trico_45"
+  - first:
+      213: 6383420899626381626
+    second: "Cubo servidor industrial isom\xE9trico_46"
+  - first:
+      213: 9067119795440672102
+    second: "Cubo servidor industrial isom\xE9trico_47"
+  - first:
+      213: 440042421060407699
+    second: "Cubo servidor industrial isom\xE9trico_48"
+  - first:
+      213: -8178500267945567977
+    second: "Cubo servidor industrial isom\xE9trico_49"
+  - first:
+      213: 2054673488699604071
+    second: "Cubo servidor industrial isom\xE9trico_50"
+  - first:
+      213: -2845409108711885589
+    second: "Cubo servidor industrial isom\xE9trico_51"
+  - first:
+      213: 1001775546091176258
+    second: "Cubo servidor industrial isom\xE9trico_52"
+  - first:
+      213: -6426612785362442847
+    second: "Cubo servidor industrial isom\xE9trico_53"
+  - first:
+      213: -1648311018345017988
+    second: "Cubo servidor industrial isom\xE9trico_54"
+  - first:
+      213: -2509111909228740649
+    second: "Cubo servidor industrial isom\xE9trico_55"
+  - first:
+      213: 4031370328549946253
+    second: "Cubo servidor industrial isom\xE9trico_56"
+  - first:
+      213: 7477949411562352495
+    second: "Cubo servidor industrial isom\xE9trico_57"
+  - first:
+      213: -6358179809642672653
+    second: "Cubo servidor industrial isom\xE9trico_58"
+  - first:
+      213: -8420637686655262867
+    second: "Cubo servidor industrial isom\xE9trico_59"
+  - first:
+      213: 2029101569750398047
+    second: "Cubo servidor industrial isom\xE9trico_60"
+  - first:
+      213: -1760132489024274926
+    second: "Cubo servidor industrial isom\xE9trico_61"
+  - first:
+      213: -4186842015897683728
+    second: "Cubo servidor industrial isom\xE9trico_62"
+  - first:
+      213: -6744008705121790511
+    second: "Cubo servidor industrial isom\xE9trico_63"
+  - first:
+      213: 8624583538020102285
+    second: "Cubo servidor industrial isom\xE9trico_64"
+  - first:
+      213: -8854008544541250008
+    second: "Cubo servidor industrial isom\xE9trico_65"
+  - first:
+      213: 8967814304225493694
+    second: "Cubo servidor industrial isom\xE9trico_66"
+  - first:
+      213: -6408614480724243963
+    second: "Cubo servidor industrial isom\xE9trico_67"
+  - first:
+      213: 7931803851554023946
+    second: "Cubo servidor industrial isom\xE9trico_68"
+  - first:
+      213: 3801357788980312716
+    second: "Cubo servidor industrial isom\xE9trico_69"
+  - first:
+      213: -5749829471401874195
+    second: "Cubo servidor industrial isom\xE9trico_70"
+  - first:
+      213: 3729897652049674173
+    second: "Cubo servidor industrial isom\xE9trico_71"
+  - first:
+      213: 8699550130502709078
+    second: "Cubo servidor industrial isom\xE9trico_72"
+  - first:
+      213: 1300035841642211030
+    second: "Cubo servidor industrial isom\xE9trico_73"
+  - first:
+      213: 1338299077778420313
+    second: "Cubo servidor industrial isom\xE9trico_74"
+  - first:
+      213: -4819826506402260710
+    second: "Cubo servidor industrial isom\xE9trico_75"
+  - first:
+      213: 932140183304514780
+    second: "Cubo servidor industrial isom\xE9trico_76"
+  - first:
+      213: -2819220714868780835
+    second: "Cubo servidor industrial isom\xE9trico_77"
+  - first:
+      213: -8765281036160819835
+    second: "Cubo servidor industrial isom\xE9trico_78"
+  - first:
+      213: 3453201166961925532
+    second: "Cubo servidor industrial isom\xE9trico_79"
+  - first:
+      213: -3875966151417985724
+    second: "Cubo servidor industrial isom\xE9trico_80"
+  - first:
+      213: -7786828308923023440
+    second: "Cubo servidor industrial isom\xE9trico_81"
+  - first:
+      213: 5767321051778866399
+    second: "Cubo servidor industrial isom\xE9trico_82"
+  - first:
+      213: 579696593943548448
+    second: "Cubo servidor industrial isom\xE9trico_83"
+  - first:
+      213: -6262750731989446103
+    second: "Cubo servidor industrial isom\xE9trico_84"
+  - first:
+      213: -1091396156624411494
+    second: "Cubo servidor industrial isom\xE9trico_85"
+  - first:
+      213: 8961668424230597246
+    second: "Cubo servidor industrial isom\xE9trico_86"
+  - first:
+      213: 7453538845692876474
+    second: "Cubo servidor industrial isom\xE9trico_87"
+  - first:
+      213: -3692587474670879510
+    second: "Cubo servidor industrial isom\xE9trico_88"
+  - first:
+      213: 8335318852589258813
+    second: "Cubo servidor industrial isom\xE9trico_89"
+  - first:
+      213: -2700857312391488488
+    second: "Cubo servidor industrial isom\xE9trico_90"
+  - first:
+      213: -5232055592368708958
+    second: "Cubo servidor industrial isom\xE9trico_91"
+  - first:
+      213: -4852800624609929226
+    second: "Cubo servidor industrial isom\xE9trico_92"
+  - first:
+      213: -6218559797353662187
+    second: "Cubo servidor industrial isom\xE9trico_93"
+  - first:
+      213: -1424663123640606158
+    second: "Cubo servidor industrial isom\xE9trico_94"
+  - first:
+      213: 2323223821572095325
+    second: "Cubo servidor industrial isom\xE9trico_95"
+  - first:
+      213: 87865609493224267
+    second: "Cubo servidor industrial isom\xE9trico_96"
+  - first:
+      213: -3554265698549858043
+    second: "Cubo servidor industrial isom\xE9trico_97"
+  - first:
+      213: 1863932792825085505
+    second: "Cubo servidor industrial isom\xE9trico_98"
+  - first:
+      213: 1870674238517365536
+    second: "Cubo servidor industrial isom\xE9trico_99"
+  - first:
+      213: -7539577309703323474
+    second: "Cubo servidor industrial isom\xE9trico_100"
+  - first:
+      213: 6689789559127631433
+    second: "Cubo servidor industrial isom\xE9trico_101"
+  - first:
+      213: -6552484559082859560
+    second: "Cubo servidor industrial isom\xE9trico_102"
+  - first:
+      213: 8962533701555380336
+    second: "Cubo servidor industrial isom\xE9trico_103"
+  - first:
+      213: -5175237411569579473
+    second: "Cubo servidor industrial isom\xE9trico_104"
+  - first:
+      213: 8643166517518079751
+    second: "Cubo servidor industrial isom\xE9trico_105"
+  - first:
+      213: 2615437457052612879
+    second: "Cubo servidor industrial isom\xE9trico_106"
+  - first:
+      213: -3009884405026875126
+    second: "Cubo servidor industrial isom\xE9trico_107"
+  - first:
+      213: -5851884179389597898
+    second: "Cubo servidor industrial isom\xE9trico_108"
+  - first:
+      213: -2994602682087781912
+    second: "Cubo servidor industrial isom\xE9trico_109"
+  - first:
+      213: -4852955797342719224
+    second: "Cubo servidor industrial isom\xE9trico_110"
+  - first:
+      213: 5367510799882599422
+    second: "Cubo servidor industrial isom\xE9trico_111"
+  - first:
+      213: -5591860884894514298
+    second: "Cubo servidor industrial isom\xE9trico_112"
+  - first:
+      213: -6426160012111262828
+    second: "Cubo servidor industrial isom\xE9trico_113"
+  - first:
+      213: -1980294708145038055
+    second: "Cubo servidor industrial isom\xE9trico_114"
+  - first:
+      213: 1264524099469393580
+    second: "Cubo servidor industrial isom\xE9trico_115"
+  - first:
+      213: -7923801257981335345
+    second: "Cubo servidor industrial isom\xE9trico_116"
+  - first:
+      213: -1089076405127648117
+    second: "Cubo servidor industrial isom\xE9trico_117"
+  - first:
+      213: 8239096444257278735
+    second: "Cubo servidor industrial isom\xE9trico_118"
+  - first:
+      213: -5348289824016070929
+    second: "Cubo servidor industrial isom\xE9trico_119"
+  - first:
+      213: -6931682497470717198
+    second: "Cubo servidor industrial isom\xE9trico_120"
+  - first:
+      213: 7702943773624778112
+    second: "Cubo servidor industrial isom\xE9trico_121"
+  - first:
+      213: -6560550444136522145
+    second: "Cubo servidor industrial isom\xE9trico_122"
+  - first:
+      213: 6623308820223874241
+    second: "Cubo servidor industrial isom\xE9trico_123"
+  - first:
+      213: -7620249530976398498
+    second: "Cubo servidor industrial isom\xE9trico_124"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 750
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_0"
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1096
+        width: 189
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a7ee7783be71b40800000000000000
+      internalID: 5411052105071753859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_1"
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1144
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64c027f07a7e2a80800000000000000
+      internalID: -8489713621945760662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_2"
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1047
+        width: 126
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e8081e4f82a24e0800000000000000
+      internalID: -2005745651819704674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_3"
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1090
+        width: 92
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c4302ef3f6c2090800000000000000
+      internalID: -8057943313107170280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_4"
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1094
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aa5d825c0407450800000000000000
+      internalID: 6084434312115366443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_5"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1132
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8d2b509de96d9a0800000000000000
+      internalID: -6208600381342951178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_6"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1096
+        width: 59
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246cc7135fbbaf3d0800000000000000
+      internalID: -3172016325757450686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_7"
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1126
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91637271561803d40800000000000000
+      internalID: 5562087810982688281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_8"
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1120
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5a079002b272540800000000000000
+      internalID: 4982998929306068459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_9"
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 981
+        width: 181
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbc2a97c82cf6dc0800000000000000
+      internalID: -3643479664927519821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_10"
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1080
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe84802a827032d00800000000000000
+      internalID: 946608217776474351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_11"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1106
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6318108e3011b750800000000000000
+      internalID: 6318849612800594798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_12"
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1090
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57091b568f59a32c0800000000000000
+      internalID: -4451080387611750283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_13"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 968
+        width: 152
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a3cd54ec2be7910800000000000000
+      internalID: 1837102297018808953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_14"
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1090
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a7d76f02cce9800800000000000000
+      internalID: 621158240570145342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_15"
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 965
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9565219fc0846a0800000000000000
+      internalID: -6464903001196308033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_16"
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 959
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3207dae46ddecbe0800000000000000
+      internalID: -1454982204087664067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_17"
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 29
+        width: 795
+        height: 1005
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3af0d8416564ab0800000000000000
+      internalID: -5024233688019262545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_18"
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 935
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a2474338fd04780800000000000000
+      internalID: -8700708725466060157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_19"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 936
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a0335ae1fa88420800000000000000
+      internalID: 2632546528353520233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_20"
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 871
+        width: 94
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20246bf5ac610ec80800000000000000
+      internalID: -8295605455171468798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_21"
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 946
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd50c6b8a17e04410800000000000000
+      internalID: 1459420380462319069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_22"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 894
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a9d85a060fff3f0800000000000000
+      internalID: -864708305546798473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_23"
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 921
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676e1234a161a1860800000000000000
+      internalID: 7501332431390238326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_24"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 921
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288362faf93cff000800000000000000
+      internalID: 71991209666951298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_25"
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 881
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582f2ec65197b5fc0800000000000000
+      internalID: -3505074752049712507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_26"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 881
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5027cbadd16f5ed00800000000000000
+      internalID: 1001477100244070917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_27"
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 897
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2ba16b7b4b4b790800000000000000
+      internalID: -7515183177047297295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_28"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 825
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b71c64f900fcc200800000000000000
+      internalID: 201800008870926262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_29"
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 865
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56838e23d6bbbb440800000000000000
+      internalID: 4952758292903901285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_30"
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 697
+        width: 125
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f7612753de94b80800000000000000
+      internalID: -8409930015334564016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_31"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 823
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7a7f952029593c0800000000000000
+      internalID: -4353412925986723883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_32"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 793
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455015f63d7d30440800000000000000
+      internalID: 4900998122614883668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_33"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 791
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdb3e51799930000800000000000000
+      internalID: 1013299116490181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_34"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 823
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195b7c7f66904ff50800000000000000
+      internalID: 6914161665768928657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_35"
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 432
+        width: 239
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e59851a9395e1e0800000000000000
+      internalID: -2169165355513454984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_36"
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 801
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e3fecf563e715f0800000000000000
+      internalID: -785909582778122688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_37"
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 817
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadafdc2dd38ad670800000000000000
+      internalID: 8564302627362287023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_38"
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 791
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26b23250511300c0800000000000000
+      internalID: -4610822556823144915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_39"
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 793
+        width: 58
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318de00cea6ae8390800000000000000
+      internalID: -7814125033964513261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_40"
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 771
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee02025c11f4d7670800000000000000
+      internalID: 8538067406304583918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_41"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 769
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299a900e62c089360800000000000000
+      internalID: 7176499367321905554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_42"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 745
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa535c1f500a4650800000000000000
+      internalID: 6217782644035508989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_43"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 743
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af09c0994d1b97790800000000000000
+      internalID: -7531793375141523206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_44"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 707
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcba8fa112d11aa60800000000000000
+      internalID: 7683454467294407631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_45"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 681
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613c2c0616524a8c0800000000000000
+      internalID: -3989022269777984746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_46"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 711
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31f806cc77769850800000000000000
+      internalID: 6383420899626381626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_47"
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 705
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d572f0a61e4dd70800000000000000
+      internalID: 9067119795440672102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_48"
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 640
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391986120485b1600800000000000000
+      internalID: 440042421060407699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_49"
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 657
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719daad7651208e80800000000000000
+      internalID: -8178500267945567977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_50"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 490
+        width: 179
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c3a5fd6aaa38c10800000000000000
+      internalID: 2054673488699604071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_51"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 584
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be43192cd731388d0800000000000000
+      internalID: -2845409108711885589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_52"
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 550
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24100713d8507ed00800000000000000
+      internalID: 1001775546091176258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_53"
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 545
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5ec7ba8b510d6a0800000000000000
+      internalID: -6426612785362442847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_54"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 531
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dce28acd50029e0800000000000000
+      internalID: -1648311018345017988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_55"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 440
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dff7bc2308dd2dd0800000000000000
+      internalID: -2509111909228740649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_56"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 480
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83f44764fd42f730800000000000000
+      internalID: 4031370328549946253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_57"
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 472
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fe384be5307c760800000000000000
+      internalID: 7477949411562352495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_58"
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 448
+        width: 40
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd0034762533c7a0800000000000000
+      internalID: -6358179809642672653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_59"
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 480
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f55a073a2e32b80800000000000000
+      internalID: -8420637686655262867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_60"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 408
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54f8268021d82c10800000000000000
+      internalID: 2029101569750398047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_61"
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 454
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e751aa3d0c297e0800000000000000
+      internalID: -1760132489024274926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_62"
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 416
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8fcbf8e5955e5c0800000000000000
+      internalID: -4186842015897683728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_63"
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 432
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5d21160d77862a0800000000000000
+      internalID: -6744008705121790511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_64"
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 414
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80be57680da0b770800000000000000
+      internalID: 8624583538020102285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_65"
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 406
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e6858a32e302580800000000000000
+      internalID: -8854008544541250008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_66"
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 390
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2070f9893147c70800000000000000
+      internalID: 8967814304225493694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_67"
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 400
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ac10685170017a0800000000000000
+      internalID: -6408614480724243963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_68"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 392
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ae3f7149d631e60800000000000000
+      internalID: 7931803851554023946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_69"
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 374
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8af554c4c221c430800000000000000
+      internalID: 3801357788980312716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_70"
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 363
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dece4064f808430b0800000000000000
+      internalID: -5749829471401874195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_71"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 167
+        width: 237
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbffbf6172243c330800000000000000
+      internalID: 3729897652049674173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_72"
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 245
+        width: 80
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f215260c20bb870800000000000000
+      internalID: 8699550130502709078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_73"
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 352
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d62c58c5b7aa0210800000000000000
+      internalID: 1300035841642211030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_74"
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 256
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952373eabe7929210800000000000000
+      internalID: 1338299077778420313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_75"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 221
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1991e634598c1db0800000000000000
+      internalID: -4819826506402260710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_76"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 256
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcabbade80afec00800000000000000
+      internalID: 932140183304514780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_77"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 209
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0d2da52bd10e8d0800000000000000
+      internalID: -2819220714868780835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_78"
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 229
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d9a2b86577b5680800000000000000
+      internalID: -8765281036160819835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_79"
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 239
+        width: 110
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ddabe5a2c3cef20800000000000000
+      internalID: 3453201166961925532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_80"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 219
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4450b4f225dc53ac0800000000000000
+      internalID: -3875966151417985724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_81"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 215
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfffafc8e0afe390800000000000000
+      internalID: -7786828308923023440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_82"
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 143
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc59e4a0f3a90050800000000000000
+      internalID: 5767321051778866399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_83"
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 211
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02252871bfe7b0800800000000000000
+      internalID: 579696593943548448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_84"
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 223
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92293f6046d3619a0800000000000000
+      internalID: -6262750731989446103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_85"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 183
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94ec2f5af49ad0f0800000000000000
+      internalID: -1091396156624411494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_86"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 171
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72791d63fd3e5c70800000000000000
+      internalID: 8961668424230597246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_87"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 175
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab65911f61a407760800000000000000
+      internalID: 7453538845692876474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_88"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 182
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec7f26814b41ccc0800000000000000
+      internalID: -3692587474670879510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_89"
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38033285500da370800000000000000
+      internalID: 8335318852589258813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_90"
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 149
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c93e98590a48ad0800000000000000
+      internalID: -2700857312391488488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_91"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 138
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a264cbc8210467b0800000000000000
+      internalID: -5232055592368708958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_92"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 159
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7d45c0b8367acb0800000000000000
+      internalID: -4852800624609929226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_93"
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 161
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519b538cfcc33b9a0800000000000000
+      internalID: -6218559797353662187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_94"
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 143
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232adceef649a3ce0800000000000000
+      internalID: -1424663123640606158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_95"
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 159
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5db78ab1cfbd3020800000000000000
+      internalID: 2323223821572095325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_96"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 143
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b11d96e49283100800000000000000
+      internalID: 87865609493224267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_97"
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 145
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5018490bd26bcaec0800000000000000
+      internalID: -3554265698549858043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_98"
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 141
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e7a81eff40ed910800000000000000
+      internalID: 1863932792825085505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_99"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 145
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b4d450f48f5f910800000000000000
+      internalID: 1870674238517365536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_100"
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 151
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0c98a126a0e5790800000000000000
+      internalID: -7539577309703323474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_101"
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 139
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9466be5f828e6dc50800000000000000
+      internalID: 6689789559127631433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_102"
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 147
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d352a39206e015a0800000000000000
+      internalID: -6552484559082859560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_103"
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 124
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070eca08ae0516c70800000000000000
+      internalID: 8962533701555380336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_104"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 119
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a45176efcdd28b0800000000000000
+      internalID: -5175237411569579473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_105"
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 140
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707173b7722b2f770800000000000000
+      internalID: 8643166517518079751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_106"
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 139
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f093fdf8286eb4420800000000000000
+      internalID: 2615437457052612879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_107"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 110
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a099267a41eba36d0800000000000000
+      internalID: -3009884405026875126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_108"
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 141
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63731cce75ee9cea0800000000000000
+      internalID: -5851884179389597898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_109"
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 134
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9c9ba0ab80176d0800000000000000
+      internalID: -2994602682087781912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_110"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 117
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803f6b41a66d6acb0800000000000000
+      internalID: -4852955797342719224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_111"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 127
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb331b52aa3d7a40800000000000000
+      internalID: 5367510799882599422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_112"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 129
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6830672f628b562b0800000000000000
+      internalID: -5591860884894514298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_113"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 129
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bc9482481b1d6a0800000000000000
+      internalID: -6426160012111262828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_114"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 127
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ddd6a74749484e0800000000000000
+      internalID: -1980294708145038055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_115"
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 129
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae3bcef7fd7c8110800000000000000
+      internalID: 1264524099469393580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_116"
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 115
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8aa3becb0090290800000000000000
+      internalID: -7923801257981335345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_117"
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 119
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c6b1b97c2d2e0f0800000000000000
+      internalID: -1089076405127648117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_118"
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 111
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b932e3096275270800000000000000
+      internalID: 8239096444257278735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_119"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 113
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe68fa3ddbe07c5b0800000000000000
+      internalID: -5348289824016070929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_120"
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 111
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f227728e77bdcf90800000000000000
+      internalID: -6931682497470717198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_121"
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 113
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d36b7dc8a56ea60800000000000000
+      internalID: 7702943773624778112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_122"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e163e512e34f4a0800000000000000
+      internalID: -6560550444136522145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_123"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 105
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4d72bb748baeb50800000000000000
+      internalID: 6623308820223874241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cubo servidor industrial isom\xE9trico_124"
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 79
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e539056ec6f6f3690800000000000000
+      internalID: -7620249530976398498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Cubo servidor industrial isom\xE9trico_0": 5411052105071753859
+      "Cubo servidor industrial isom\xE9trico_1": -8489713621945760662
+      "Cubo servidor industrial isom\xE9trico_10": 946608217776474351
+      "Cubo servidor industrial isom\xE9trico_100": -7539577309703323474
+      "Cubo servidor industrial isom\xE9trico_101": 6689789559127631433
+      "Cubo servidor industrial isom\xE9trico_102": -6552484559082859560
+      "Cubo servidor industrial isom\xE9trico_103": 8962533701555380336
+      "Cubo servidor industrial isom\xE9trico_104": -5175237411569579473
+      "Cubo servidor industrial isom\xE9trico_105": 8643166517518079751
+      "Cubo servidor industrial isom\xE9trico_106": 2615437457052612879
+      "Cubo servidor industrial isom\xE9trico_107": -3009884405026875126
+      "Cubo servidor industrial isom\xE9trico_108": -5851884179389597898
+      "Cubo servidor industrial isom\xE9trico_109": -2994602682087781912
+      "Cubo servidor industrial isom\xE9trico_11": 6318849612800594798
+      "Cubo servidor industrial isom\xE9trico_110": -4852955797342719224
+      "Cubo servidor industrial isom\xE9trico_111": 5367510799882599422
+      "Cubo servidor industrial isom\xE9trico_112": -5591860884894514298
+      "Cubo servidor industrial isom\xE9trico_113": -6426160012111262828
+      "Cubo servidor industrial isom\xE9trico_114": -1980294708145038055
+      "Cubo servidor industrial isom\xE9trico_115": 1264524099469393580
+      "Cubo servidor industrial isom\xE9trico_116": -7923801257981335345
+      "Cubo servidor industrial isom\xE9trico_117": -1089076405127648117
+      "Cubo servidor industrial isom\xE9trico_118": 8239096444257278735
+      "Cubo servidor industrial isom\xE9trico_119": -5348289824016070929
+      "Cubo servidor industrial isom\xE9trico_12": -4451080387611750283
+      "Cubo servidor industrial isom\xE9trico_120": -6931682497470717198
+      "Cubo servidor industrial isom\xE9trico_121": 7702943773624778112
+      "Cubo servidor industrial isom\xE9trico_122": -6560550444136522145
+      "Cubo servidor industrial isom\xE9trico_123": 6623308820223874241
+      "Cubo servidor industrial isom\xE9trico_124": -7620249530976398498
+      "Cubo servidor industrial isom\xE9trico_13": 1837102297018808953
+      "Cubo servidor industrial isom\xE9trico_14": 621158240570145342
+      "Cubo servidor industrial isom\xE9trico_15": -6464903001196308033
+      "Cubo servidor industrial isom\xE9trico_16": -1454982204087664067
+      "Cubo servidor industrial isom\xE9trico_17": -5024233688019262545
+      "Cubo servidor industrial isom\xE9trico_18": -8700708725466060157
+      "Cubo servidor industrial isom\xE9trico_19": 2632546528353520233
+      "Cubo servidor industrial isom\xE9trico_2": -2005745651819704674
+      "Cubo servidor industrial isom\xE9trico_20": -8295605455171468798
+      "Cubo servidor industrial isom\xE9trico_21": 1459420380462319069
+      "Cubo servidor industrial isom\xE9trico_22": -864708305546798473
+      "Cubo servidor industrial isom\xE9trico_23": 7501332431390238326
+      "Cubo servidor industrial isom\xE9trico_24": 71991209666951298
+      "Cubo servidor industrial isom\xE9trico_25": -3505074752049712507
+      "Cubo servidor industrial isom\xE9trico_26": 1001477100244070917
+      "Cubo servidor industrial isom\xE9trico_27": -7515183177047297295
+      "Cubo servidor industrial isom\xE9trico_28": 201800008870926262
+      "Cubo servidor industrial isom\xE9trico_29": 4952758292903901285
+      "Cubo servidor industrial isom\xE9trico_3": -8057943313107170280
+      "Cubo servidor industrial isom\xE9trico_30": -8409930015334564016
+      "Cubo servidor industrial isom\xE9trico_31": -4353412925986723883
+      "Cubo servidor industrial isom\xE9trico_32": 4900998122614883668
+      "Cubo servidor industrial isom\xE9trico_33": 1013299116490181
+      "Cubo servidor industrial isom\xE9trico_34": 6914161665768928657
+      "Cubo servidor industrial isom\xE9trico_35": -2169165355513454984
+      "Cubo servidor industrial isom\xE9trico_36": -785909582778122688
+      "Cubo servidor industrial isom\xE9trico_37": 8564302627362287023
+      "Cubo servidor industrial isom\xE9trico_38": -4610822556823144915
+      "Cubo servidor industrial isom\xE9trico_39": -7814125033964513261
+      "Cubo servidor industrial isom\xE9trico_4": 6084434312115366443
+      "Cubo servidor industrial isom\xE9trico_40": 8538067406304583918
+      "Cubo servidor industrial isom\xE9trico_41": 7176499367321905554
+      "Cubo servidor industrial isom\xE9trico_42": 6217782644035508989
+      "Cubo servidor industrial isom\xE9trico_43": -7531793375141523206
+      "Cubo servidor industrial isom\xE9trico_44": 7683454467294407631
+      "Cubo servidor industrial isom\xE9trico_45": -3989022269777984746
+      "Cubo servidor industrial isom\xE9trico_46": 6383420899626381626
+      "Cubo servidor industrial isom\xE9trico_47": 9067119795440672102
+      "Cubo servidor industrial isom\xE9trico_48": 440042421060407699
+      "Cubo servidor industrial isom\xE9trico_49": -8178500267945567977
+      "Cubo servidor industrial isom\xE9trico_5": -6208600381342951178
+      "Cubo servidor industrial isom\xE9trico_50": 2054673488699604071
+      "Cubo servidor industrial isom\xE9trico_51": -2845409108711885589
+      "Cubo servidor industrial isom\xE9trico_52": 1001775546091176258
+      "Cubo servidor industrial isom\xE9trico_53": -6426612785362442847
+      "Cubo servidor industrial isom\xE9trico_54": -1648311018345017988
+      "Cubo servidor industrial isom\xE9trico_55": -2509111909228740649
+      "Cubo servidor industrial isom\xE9trico_56": 4031370328549946253
+      "Cubo servidor industrial isom\xE9trico_57": 7477949411562352495
+      "Cubo servidor industrial isom\xE9trico_58": -6358179809642672653
+      "Cubo servidor industrial isom\xE9trico_59": -8420637686655262867
+      "Cubo servidor industrial isom\xE9trico_6": -3172016325757450686
+      "Cubo servidor industrial isom\xE9trico_60": 2029101569750398047
+      "Cubo servidor industrial isom\xE9trico_61": -1760132489024274926
+      "Cubo servidor industrial isom\xE9trico_62": -4186842015897683728
+      "Cubo servidor industrial isom\xE9trico_63": -6744008705121790511
+      "Cubo servidor industrial isom\xE9trico_64": 8624583538020102285
+      "Cubo servidor industrial isom\xE9trico_65": -8854008544541250008
+      "Cubo servidor industrial isom\xE9trico_66": 8967814304225493694
+      "Cubo servidor industrial isom\xE9trico_67": -6408614480724243963
+      "Cubo servidor industrial isom\xE9trico_68": 7931803851554023946
+      "Cubo servidor industrial isom\xE9trico_69": 3801357788980312716
+      "Cubo servidor industrial isom\xE9trico_7": 5562087810982688281
+      "Cubo servidor industrial isom\xE9trico_70": -5749829471401874195
+      "Cubo servidor industrial isom\xE9trico_71": 3729897652049674173
+      "Cubo servidor industrial isom\xE9trico_72": 8699550130502709078
+      "Cubo servidor industrial isom\xE9trico_73": 1300035841642211030
+      "Cubo servidor industrial isom\xE9trico_74": 1338299077778420313
+      "Cubo servidor industrial isom\xE9trico_75": -4819826506402260710
+      "Cubo servidor industrial isom\xE9trico_76": 932140183304514780
+      "Cubo servidor industrial isom\xE9trico_77": -2819220714868780835
+      "Cubo servidor industrial isom\xE9trico_78": -8765281036160819835
+      "Cubo servidor industrial isom\xE9trico_79": 3453201166961925532
+      "Cubo servidor industrial isom\xE9trico_8": 4982998929306068459
+      "Cubo servidor industrial isom\xE9trico_80": -3875966151417985724
+      "Cubo servidor industrial isom\xE9trico_81": -7786828308923023440
+      "Cubo servidor industrial isom\xE9trico_82": 5767321051778866399
+      "Cubo servidor industrial isom\xE9trico_83": 579696593943548448
+      "Cubo servidor industrial isom\xE9trico_84": -6262750731989446103
+      "Cubo servidor industrial isom\xE9trico_85": -1091396156624411494
+      "Cubo servidor industrial isom\xE9trico_86": 8961668424230597246
+      "Cubo servidor industrial isom\xE9trico_87": 7453538845692876474
+      "Cubo servidor industrial isom\xE9trico_88": -3692587474670879510
+      "Cubo servidor industrial isom\xE9trico_89": 8335318852589258813
+      "Cubo servidor industrial isom\xE9trico_9": -3643479664927519821
+      "Cubo servidor industrial isom\xE9trico_90": -2700857312391488488
+      "Cubo servidor industrial isom\xE9trico_91": -5232055592368708958
+      "Cubo servidor industrial isom\xE9trico_92": -4852800624609929226
+      "Cubo servidor industrial isom\xE9trico_93": -6218559797353662187
+      "Cubo servidor industrial isom\xE9trico_94": -1424663123640606158
+      "Cubo servidor industrial isom\xE9trico_95": 2323223821572095325
+      "Cubo servidor industrial isom\xE9trico_96": 87865609493224267
+      "Cubo servidor industrial isom\xE9trico_97": -3554265698549858043
+      "Cubo servidor industrial isom\xE9trico_98": 1863932792825085505
+      "Cubo servidor industrial isom\xE9trico_99": 1870674238517365536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

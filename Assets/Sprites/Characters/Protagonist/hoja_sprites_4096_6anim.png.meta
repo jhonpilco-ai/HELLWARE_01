@@ -1,0 +1,1224 @@
+fileFormatVersion: 2
+guid: 206c735ea29fdaa40972f69e0e725697
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4241313428129407698
+    second: hoja_sprites_4096_6anim_0
+  - first:
+      213: 2049667854070725049
+    second: hoja_sprites_4096_6anim_1
+  - first:
+      213: -5066033609715373639
+    second: hoja_sprites_4096_6anim_2
+  - first:
+      213: 5236824725681825267
+    second: hoja_sprites_4096_6anim_3
+  - first:
+      213: -8879114073062636494
+    second: hoja_sprites_4096_6anim_4
+  - first:
+      213: 7801017689593339621
+    second: hoja_sprites_4096_6anim_5
+  - first:
+      213: -9032418293367315969
+    second: hoja_sprites_4096_6anim_6
+  - first:
+      213: -720963899061408764
+    second: hoja_sprites_4096_6anim_7
+  - first:
+      213: 1124099760804644909
+    second: hoja_sprites_4096_6anim_8
+  - first:
+      213: -8729154001099824700
+    second: hoja_sprites_4096_6anim_9
+  - first:
+      213: 7097850058978031721
+    second: hoja_sprites_4096_6anim_10
+  - first:
+      213: 757884880462640346
+    second: hoja_sprites_4096_6anim_11
+  - first:
+      213: 6628215137907390736
+    second: hoja_sprites_4096_6anim_12
+  - first:
+      213: -1850858288040449327
+    second: hoja_sprites_4096_6anim_13
+  - first:
+      213: 1397513775887000389
+    second: hoja_sprites_4096_6anim_14
+  - first:
+      213: 1914933774933312215
+    second: hoja_sprites_4096_6anim_15
+  - first:
+      213: -90750052254134629
+    second: hoja_sprites_4096_6anim_16
+  - first:
+      213: 261552246129771076
+    second: hoja_sprites_4096_6anim_17
+  - first:
+      213: -1225826890680240590
+    second: hoja_sprites_4096_6anim_18
+  - first:
+      213: 6254362774884589565
+    second: hoja_sprites_4096_6anim_19
+  - first:
+      213: 6854104550318058649
+    second: hoja_sprites_4096_6anim_20
+  - first:
+      213: 2501934876518473737
+    second: hoja_sprites_4096_6anim_21
+  - first:
+      213: -4694573627509390523
+    second: hoja_sprites_4096_6anim_22
+  - first:
+      213: -8798631823939196473
+    second: hoja_sprites_4096_6anim_23
+  - first:
+      213: -6793267674582421598
+    second: hoja_sprites_4096_6anim_24
+  - first:
+      213: 2611054629368117251
+    second: hoja_sprites_4096_6anim_25
+  - first:
+      213: 566515036344576464
+    second: hoja_sprites_4096_6anim_26
+  - first:
+      213: 8600947705289262506
+    second: hoja_sprites_4096_6anim_27
+  - first:
+      213: -1894445168207271171
+    second: hoja_sprites_4096_6anim_28
+  - first:
+      213: 792310761750581572
+    second: hoja_sprites_4096_6anim_29
+  - first:
+      213: -3785938665065658076
+    second: hoja_sprites_4096_6anim_30
+  - first:
+      213: -2765259809956951018
+    second: hoja_sprites_4096_6anim_31
+  - first:
+      213: 3698439341386998893
+    second: hoja_sprites_4096_6anim_32
+  - first:
+      213: -1491614174027449313
+    second: hoja_sprites_4096_6anim_33
+  - first:
+      213: 4013805318261433942
+    second: hoja_sprites_4096_6anim_34
+  - first:
+      213: -2177897525798661419
+    second: hoja_sprites_4096_6anim_35
+  - first:
+      213: -7174853566501543577
+    second: hoja_sprites_4096_6anim_36
+  - first:
+      213: -7799689401300079140
+    second: hoja_sprites_4096_6anim_37
+  - first:
+      213: 8627468398053855342
+    second: hoja_sprites_4096_6anim_38
+  - first:
+      213: -4847304548065342963
+    second: hoja_sprites_4096_6anim_39
+  - first:
+      213: -4332044009882835700
+    second: hoja_sprites_4096_6anim_40
+  - first:
+      213: 4349094643923915516
+    second: hoja_sprites_4096_6anim_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_0
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 3625
+        width: 256
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d904798e3d325c0800000000000000
+      internalID: -4241313428129407698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_1
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 3625
+        width: 249
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b93c6dbd02e17c10800000000000000
+      internalID: 2049667854070725049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_2
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 3625
+        width: 261
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9a9b0e545d1b9b0800000000000000
+      internalID: -5066033609715373639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_3
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 3625
+        width: 254
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f56f359750fca840800000000000000
+      internalID: 5236824725681825267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_4
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 3625
+        width: 247
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2340eea4bcc07c480800000000000000
+      internalID: -8879114073062636494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_5
+      rect:
+        serializedVersion: 2
+        x: 2692
+        y: 3625
+        width: 247
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eedfb2d148c24c60800000000000000
+      internalID: 7801017689593339621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_6
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 3113
+        width: 266
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1e9110b6766a280800000000000000
+      internalID: -9032418293367315969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_7
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 3113
+        width: 249
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c6094572f9ef5f0800000000000000
+      internalID: -720963899061408764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_8
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 3113
+        width: 256
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28ccd6d6ca999f00800000000000000
+      internalID: 1124099760804644909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_9
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 3113
+        width: 261
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1e3ce5fa0dbd680800000000000000
+      internalID: -8729154001099824700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_10
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 3113
+        width: 261
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968fe5ac501a08260800000000000000
+      internalID: 7097850058978031721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_11
+      rect:
+        serializedVersion: 2
+        x: 2690
+        y: 3113
+        width: 252
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad47d98884c848a00800000000000000
+      internalID: 757884880462640346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_12
+      rect:
+        serializedVersion: 2
+        x: 3195
+        y: 3113
+        width: 266
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01936d5dc862cfb50800000000000000
+      internalID: 6628215137907390736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_13
+      rect:
+        serializedVersion: 2
+        x: 3702
+        y: 3113
+        width: 276
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae2cb713e6056e0800000000000000
+      internalID: -1850858288040449327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_14
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 2601
+        width: 307
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543a574ff57f46310800000000000000
+      internalID: 1397513775887000389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_15
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 2601
+        width: 381
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d24c4f5f16339a10800000000000000
+      internalID: 1914933774933312215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_16
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 2601
+        width: 398
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e4b0cee479dbef0800000000000000
+      internalID: -90750052254134629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_17
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 2601
+        width: 295
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44245c0d16831a300800000000000000
+      internalID: 261552246129771076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_18
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2089
+        width: 328
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236f1e800fcfcfee0800000000000000
+      internalID: -1225826890680240590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_19
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2089
+        width: 300
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff1c658ec5fbc650800000000000000
+      internalID: 6254362774884589565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_20
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 2089
+        width: 278
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ca81f16cbae1f50800000000000000
+      internalID: 6854104550318058649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_21
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2089
+        width: 280
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9006b0ea388a8b220800000000000000
+      internalID: 2501934876518473737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_22
+      rect:
+        serializedVersion: 2
+        x: 2166
+        y: 2089
+        width: 276
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543c260a82689deb0800000000000000
+      internalID: -4694573627509390523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_23
+      rect:
+        serializedVersion: 2
+        x: 2692
+        y: 2089
+        width: 247
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c928a829faf4e580800000000000000
+      internalID: -8798631823939196473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_24
+      rect:
+        serializedVersion: 2
+        x: 3202
+        y: 2089
+        width: 252
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afee50da0779b1a0800000000000000
+      internalID: -6793267674582421598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_25
+      rect:
+        serializedVersion: 2
+        x: 3697
+        y: 2089
+        width: 285
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30830a8f9545c3420800000000000000
+      internalID: 2611054629368117251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_26
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1577
+        width: 312
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d96c3d8c6aacd700800000000000000
+      internalID: 566515036344576464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_27
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1577
+        width: 314
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa54a714e54bc5770800000000000000
+      internalID: 8600947705289262506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_28
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1577
+        width: 333
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfaec8e182495b5e0800000000000000
+      internalID: -1894445168207271171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_29
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1577
+        width: 350
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441dcd1a07adefa00800000000000000
+      internalID: 792310761750581572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_30
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 1577
+        width: 319
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4294857c7d4a57bc0800000000000000
+      internalID: -3785938665065658076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_31
+      rect:
+        serializedVersion: 2
+        x: 2672
+        y: 1577
+        width: 288
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c0ad39ad2df99d0800000000000000
+      internalID: -2765259809956951018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_32
+      rect:
+        serializedVersion: 2
+        x: 3208
+        y: 1577
+        width: 240
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64a3be5cfe735330800000000000000
+      internalID: 3698439341386998893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_33
+      rect:
+        serializedVersion: 2
+        x: 3722
+        y: 1577
+        width: 235
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cf727cfc8bc4be0800000000000000
+      internalID: -1491614174027449313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_34
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1065
+        width: 271
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656eb80cba6e3b730800000000000000
+      internalID: 4013805318261433942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_35
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 1065
+        width: 268
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d291914dbd86c1e0800000000000000
+      internalID: -2177897525798661419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_36
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 1065
+        width: 264
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7612b3df1bccd6c90800000000000000
+      internalID: -7174853566501543577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_37
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 1065
+        width: 276
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd212560dfe1c390800000000000000
+      internalID: -7799689401300079140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_38
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 1065
+        width: 321
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6098e83ccceab770800000000000000
+      internalID: 8627468398053855342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_39
+      rect:
+        serializedVersion: 2
+        x: 2671
+        y: 1065
+        width: 290
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a0e66123aeabcb0800000000000000
+      internalID: -4847304548065342963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_40
+      rect:
+        serializedVersion: 2
+        x: 3164
+        y: 1065
+        width: 328
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c052397dcec71e3c0800000000000000
+      internalID: -4332044009882835700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoja_sprites_4096_6anim_41
+      rect:
+        serializedVersion: 2
+        x: 3688
+        y: 1065
+        width: 304
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf293a149861b5c30800000000000000
+      internalID: 4349094643923915516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hoja_sprites_4096_6anim_0: -4241313428129407698
+      hoja_sprites_4096_6anim_1: 2049667854070725049
+      hoja_sprites_4096_6anim_10: 7097850058978031721
+      hoja_sprites_4096_6anim_11: 757884880462640346
+      hoja_sprites_4096_6anim_12: 6628215137907390736
+      hoja_sprites_4096_6anim_13: -1850858288040449327
+      hoja_sprites_4096_6anim_14: 1397513775887000389
+      hoja_sprites_4096_6anim_15: 1914933774933312215
+      hoja_sprites_4096_6anim_16: -90750052254134629
+      hoja_sprites_4096_6anim_17: 261552246129771076
+      hoja_sprites_4096_6anim_18: -1225826890680240590
+      hoja_sprites_4096_6anim_19: 6254362774884589565
+      hoja_sprites_4096_6anim_2: -5066033609715373639
+      hoja_sprites_4096_6anim_20: 6854104550318058649
+      hoja_sprites_4096_6anim_21: 2501934876518473737
+      hoja_sprites_4096_6anim_22: -4694573627509390523
+      hoja_sprites_4096_6anim_23: -8798631823939196473
+      hoja_sprites_4096_6anim_24: -6793267674582421598
+      hoja_sprites_4096_6anim_25: 2611054629368117251
+      hoja_sprites_4096_6anim_26: 566515036344576464
+      hoja_sprites_4096_6anim_27: 8600947705289262506
+      hoja_sprites_4096_6anim_28: -1894445168207271171
+      hoja_sprites_4096_6anim_29: 792310761750581572
+      hoja_sprites_4096_6anim_3: 5236824725681825267
+      hoja_sprites_4096_6anim_30: -3785938665065658076
+      hoja_sprites_4096_6anim_31: -2765259809956951018
+      hoja_sprites_4096_6anim_32: 3698439341386998893
+      hoja_sprites_4096_6anim_33: -1491614174027449313
+      hoja_sprites_4096_6anim_34: 4013805318261433942
+      hoja_sprites_4096_6anim_35: -2177897525798661419
+      hoja_sprites_4096_6anim_36: -7174853566501543577
+      hoja_sprites_4096_6anim_37: -7799689401300079140
+      hoja_sprites_4096_6anim_38: 8627468398053855342
+      hoja_sprites_4096_6anim_39: -4847304548065342963
+      hoja_sprites_4096_6anim_4: -8879114073062636494
+      hoja_sprites_4096_6anim_40: -4332044009882835700
+      hoja_sprites_4096_6anim_41: 4349094643923915516
+      hoja_sprites_4096_6anim_5: 7801017689593339621
+      hoja_sprites_4096_6anim_6: -9032418293367315969
+      hoja_sprites_4096_6anim_7: -720963899061408764
+      hoja_sprites_4096_6anim_8: 1124099760804644909
+      hoja_sprites_4096_6anim_9: -8729154001099824700
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 6e89d8e7484977d429b7f182ace819e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2889243571583451487
+    second: hellware_enemigo_robot_esqueleto_4096_0
+  - first:
+      213: 3676797665244451622
+    second: hellware_enemigo_robot_esqueleto_4096_1
+  - first:
+      213: -2371185772644639406
+    second: hellware_enemigo_robot_esqueleto_4096_2
+  - first:
+      213: 6246093615659569669
+    second: hellware_enemigo_robot_esqueleto_4096_3
+  - first:
+      213: -3141205653854022476
+    second: hellware_enemigo_robot_esqueleto_4096_4
+  - first:
+      213: -7068245907329671953
+    second: hellware_enemigo_robot_esqueleto_4096_5
+  - first:
+      213: -8223076781750477309
+    second: hellware_enemigo_robot_esqueleto_4096_6
+  - first:
+      213: -8371520232671395896
+    second: hellware_enemigo_robot_esqueleto_4096_7
+  - first:
+      213: 4764407627367898324
+    second: hellware_enemigo_robot_esqueleto_4096_8
+  - first:
+      213: 4491787867818876959
+    second: hellware_enemigo_robot_esqueleto_4096_9
+  - first:
+      213: 788911498257962333
+    second: hellware_enemigo_robot_esqueleto_4096_10
+  - first:
+      213: 1465611632880352735
+    second: hellware_enemigo_robot_esqueleto_4096_11
+  - first:
+      213: -1303739519790576986
+    second: hellware_enemigo_robot_esqueleto_4096_12
+  - first:
+      213: -7483479734757369193
+    second: hellware_enemigo_robot_esqueleto_4096_13
+  - first:
+      213: 2972742050437755611
+    second: hellware_enemigo_robot_esqueleto_4096_14
+  - first:
+      213: 2692916240701395018
+    second: hellware_enemigo_robot_esqueleto_4096_15
+  - first:
+      213: -4973097853076527031
+    second: hellware_enemigo_robot_esqueleto_4096_16
+  - first:
+      213: 5078657208476256457
+    second: hellware_enemigo_robot_esqueleto_4096_17
+  - first:
+      213: -1047324441341706904
+    second: hellware_enemigo_robot_esqueleto_4096_18
+  - first:
+      213: 7397443906142974090
+    second: hellware_enemigo_robot_esqueleto_4096_19
+  - first:
+      213: -5605400585370520021
+    second: hellware_enemigo_robot_esqueleto_4096_20
+  - first:
+      213: 6821668661602555893
+    second: hellware_enemigo_robot_esqueleto_4096_21
+  - first:
+      213: -4474322937005327063
+    second: hellware_enemigo_robot_esqueleto_4096_22
+  - first:
+      213: 4106697333910466637
+    second: hellware_enemigo_robot_esqueleto_4096_23
+  - first:
+      213: 1298757880252524909
+    second: hellware_enemigo_robot_esqueleto_4096_24
+  - first:
+      213: 8307701305057716565
+    second: hellware_enemigo_robot_esqueleto_4096_25
+  - first:
+      213: -7051700268559280824
+    second: hellware_enemigo_robot_esqueleto_4096_26
+  - first:
+      213: -2616776522966927886
+    second: hellware_enemigo_robot_esqueleto_4096_27
+  - first:
+      213: -1522190559279264089
+    second: hellware_enemigo_robot_esqueleto_4096_28
+  - first:
+      213: -5329375280961423712
+    second: hellware_enemigo_robot_esqueleto_4096_29
+  - first:
+      213: 4633799806579453750
+    second: hellware_enemigo_robot_esqueleto_4096_30
+  - first:
+      213: -4014394603013188384
+    second: hellware_enemigo_robot_esqueleto_4096_31
+  - first:
+      213: -198820744058544863
+    second: hellware_enemigo_robot_esqueleto_4096_32
+  - first:
+      213: 7586463214273054386
+    second: hellware_enemigo_robot_esqueleto_4096_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 3611
+        width: 351
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeff2e874857e7d0800000000000000
+      internalID: -2889243571583451487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_1
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 3611
+        width: 316
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62391ebfefb960330800000000000000
+      internalID: 3676797665244451622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_2
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 3482
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d5e055a1bd71fd0800000000000000
+      internalID: -2371185772644639406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_3
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 3466
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502593bdc059ea650800000000000000
+      internalID: 6246093615659569669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_4
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 3099
+        width: 332
+        height: 403
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b41593c9123864d0800000000000000
+      internalID: -3141205653854022476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_5
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 3487
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec9184ebcb88ed90800000000000000
+      internalID: -7068245907329671953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_6
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 3485
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e10071c33c1ed80800000000000000
+      internalID: -8223076781750477309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_7
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 3099
+        width: 339
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf30add3b262db80800000000000000
+      internalID: -8371520232671395896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_8
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2675
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcdc628e739e1240800000000000000
+      internalID: 4764407627367898324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 2693
+        width: 39
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10e0cb6449065e30800000000000000
+      internalID: 4491787867818876959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 2587
+        width: 323
+        height: 346
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5513ece3d6c2fa00800000000000000
+      internalID: 788911498257962333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_11
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 2587
+        width: 357
+        height: 408
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd7384d306e65410800000000000000
+      internalID: 1465611632880352735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_12
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 2589
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa8e3370df28ede0800000000000000
+      internalID: -1303739519790576986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2396
+        width: 63
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ad3f594d6552890800000000000000
+      internalID: -7483479734757369193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_14
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 2391
+        width: 37
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd27535052d414920800000000000000
+      internalID: 2972742050437755611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_15
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 2075
+        width: 261
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4013e0ad092f5520800000000000000
+      internalID: 2692916240701395018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_16
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 2075
+        width: 319
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948ad1ae9d10cfab0800000000000000
+      internalID: -4973097853076527031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 2328
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8443fb2d30b7640800000000000000
+      internalID: 5078657208476256457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_18
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2323
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d3e3538f72771f0800000000000000
+      internalID: -1047324441341706904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_19
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1563
+        width: 281
+        height: 405
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80b78f0a0009a660800000000000000
+      internalID: 7397443906142974090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_20
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1563
+        width: 289
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b263935cddd9532b0800000000000000
+      internalID: -5605400585370520021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_21
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1486
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f71c36418f6bae50800000000000000
+      internalID: 6821668661602555893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_22
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 1510
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d3a69aef208e1c0800000000000000
+      internalID: -4474322937005327063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_23
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1496
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40f6cb877bedf830800000000000000
+      internalID: 4106697333910466637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_24
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1367
+        width: 92
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69e0b5396d160210800000000000000
+      internalID: 1298757880252524909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_25
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1459
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559a3042252ea4370800000000000000
+      internalID: 8307701305057716565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_26
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 1461
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8455ffd97f3532e90800000000000000
+      internalID: -7051700268559280824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_27
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1051
+        width: 292
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f579fbdd975fabd0800000000000000
+      internalID: -2616776522966927886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_28
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 1051
+        width: 391
+        height: 412
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aec4b150c710eae0800000000000000
+      internalID: -1522190559279264089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_29
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1419
+        width: 6
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6fb8f0b614a06b0800000000000000
+      internalID: -5329375280961423712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_30
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1389
+        width: 49
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f21778f509e4040800000000000000
+      internalID: 4633799806579453750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_31
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1051
+        width: 263
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e45723b0610a48c0800000000000000
+      internalID: -4014394603013188384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_32
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 1051
+        width: 284
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d59603695ad3df0800000000000000
+      internalID: -198820744058544863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hellware_enemigo_robot_esqueleto_4096_33
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 1367
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6405c3918884960800000000000000
+      internalID: 7586463214273054386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hellware_enemigo_robot_esqueleto_4096_0: -2889243571583451487
+      hellware_enemigo_robot_esqueleto_4096_1: 3676797665244451622
+      hellware_enemigo_robot_esqueleto_4096_10: 788911498257962333
+      hellware_enemigo_robot_esqueleto_4096_11: 1465611632880352735
+      hellware_enemigo_robot_esqueleto_4096_12: -1303739519790576986
+      hellware_enemigo_robot_esqueleto_4096_13: -7483479734757369193
+      hellware_enemigo_robot_esqueleto_4096_14: 2972742050437755611
+      hellware_enemigo_robot_esqueleto_4096_15: 2692916240701395018
+      hellware_enemigo_robot_esqueleto_4096_16: -4973097853076527031
+      hellware_enemigo_robot_esqueleto_4096_17: 5078657208476256457
+      hellware_enemigo_robot_esqueleto_4096_18: -1047324441341706904
+      hellware_enemigo_robot_esqueleto_4096_19: 7397443906142974090
+      hellware_enemigo_robot_esqueleto_4096_2: -2371185772644639406
+      hellware_enemigo_robot_esqueleto_4096_20: -5605400585370520021
+      hellware_enemigo_robot_esqueleto_4096_21: 6821668661602555893
+      hellware_enemigo_robot_esqueleto_4096_22: -4474322937005327063
+      hellware_enemigo_robot_esqueleto_4096_23: 4106697333910466637
+      hellware_enemigo_robot_esqueleto_4096_24: 1298757880252524909
+      hellware_enemigo_robot_esqueleto_4096_25: 8307701305057716565
+      hellware_enemigo_robot_esqueleto_4096_26: -7051700268559280824
+      hellware_enemigo_robot_esqueleto_4096_27: -2616776522966927886
+      hellware_enemigo_robot_esqueleto_4096_28: -1522190559279264089
+      hellware_enemigo_robot_esqueleto_4096_29: -5329375280961423712
+      hellware_enemigo_robot_esqueleto_4096_3: 6246093615659569669
+      hellware_enemigo_robot_esqueleto_4096_30: 4633799806579453750
+      hellware_enemigo_robot_esqueleto_4096_31: -4014394603013188384
+      hellware_enemigo_robot_esqueleto_4096_32: -198820744058544863
+      hellware_enemigo_robot_esqueleto_4096_33: 7586463214273054386
+      hellware_enemigo_robot_esqueleto_4096_4: -3141205653854022476
+      hellware_enemigo_robot_esqueleto_4096_5: -7068245907329671953
+      hellware_enemigo_robot_esqueleto_4096_6: -8223076781750477309
+      hellware_enemigo_robot_esqueleto_4096_7: -8371520232671395896
+      hellware_enemigo_robot_esqueleto_4096_8: 4764407627367898324
+      hellware_enemigo_robot_esqueleto_4096_9: 4491787867818876959
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
